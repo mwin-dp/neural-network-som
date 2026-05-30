@@ -1,0 +1,65 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Executables
+netshow_sdl
+netshow_sdl_asan
+som_shm_trainer
+som_shm_trainer_asan
+kohonen
+batchnet
+mlp_simd
+ocrfull
+ocrtwo
+som_ocr
+test_consumer
+dmac_test
+ui
+main
+weights
+
+# Debug/profiling
+*.dSYM/
+*.plist
+vgcore.*
+
+# Data files (runtime generated)
+*.dat
+*.txt
+*.log
+finalweights.dat
+som_weights.txt
+*.png
+*.pat
+
+# Temporary/development files
+error.txt
+my.dat
+runfile.txt
+patternfile.txt
+demo.run
+newsong.txt
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Build directories
+build/
+dist/
+.cmake/
